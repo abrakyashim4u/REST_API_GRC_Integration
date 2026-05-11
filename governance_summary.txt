@@ -1,0 +1,11 @@
+
+GRC GOVERNANCE SUMMARY
+----------------------
+
+Total Findings: 200
+
+Critical Findings: 50
+High Findings: 70
+
+API Integration Status: SUCCESS
+Governance Review Status: COMPLETED

@@ -1,0 +1,201 @@
+Finding_ID,Finding_Description,Remediated,Risk_Level,Assigned_Owner
+1,Vendor security review overdue,False,Critical,Security Operations
+2,Critical vulnerability remediation past SLA,False,Critical,Security Operations
+3,Access review not completed for terminated users,False,Critical,Security Operations
+4,Sensitive data classification missing,True,Critical,Security Operations
+5,Third-party risk assessment incomplete,False,Critical,Security Operations
+6,Weak password policy detected,False,Critical,Security Operations
+7,Security awareness training overdue,False,Critical,Security Operations
+8,Unencrypted sensitive data identified,True,Critical,Security Operations
+9,Missing audit logging configuration,False,Critical,Security Operations
+10,Multi-factor authentication not enforced for privileged accounts,True,Critical,Security Operations
+11,Vendor security review overdue,True,Critical,Security Operations
+12,Critical vulnerability remediation past SLA,True,Critical,Security Operations
+13,Access review not completed for terminated users,False,Critical,Security Operations
+14,Sensitive data classification missing,True,Critical,Security Operations
+15,Third-party risk assessment incomplete,True,Critical,Security Operations
+16,Weak password policy detected,True,Critical,Security Operations
+17,Security awareness training overdue,True,Critical,Security Operations
+18,Unencrypted sensitive data identified,False,Critical,Security Operations
+19,Missing audit logging configuration,True,Critical,Security Operations
+20,Multi-factor authentication not enforced for privileged accounts,True,Critical,Security Operations
+21,Vendor security review overdue,False,Critical,Security Operations
+22,Critical vulnerability remediation past SLA,True,Critical,Security Operations
+23,Access review not completed for terminated users,False,Critical,Security Operations
+24,Sensitive data classification missing,False,Critical,Security Operations
+25,Third-party risk assessment incomplete,True,Critical,Security Operations
+26,Weak password policy detected,True,Critical,Security Operations
+27,Security awareness training overdue,True,Critical,Security Operations
+28,Unencrypted sensitive data identified,False,Critical,Security Operations
+29,Missing audit logging configuration,False,Critical,Security Operations
+30,Multi-factor authentication not enforced for privileged accounts,True,Critical,Security Operations
+31,Vendor security review overdue,False,Critical,Security Operations
+32,Critical vulnerability remediation past SLA,False,Critical,Security Operations
+33,Access review not completed for terminated users,False,Critical,Security Operations
+34,Sensitive data classification missing,False,Critical,Security Operations
+35,Third-party risk assessment incomplete,True,Critical,Security Operations
+36,Weak password policy detected,True,Critical,Security Operations
+37,Security awareness training overdue,False,Critical,Security Operations
+38,Unencrypted sensitive data identified,False,Critical,Security Operations
+39,Missing audit logging configuration,False,Critical,Security Operations
+40,Multi-factor authentication not enforced for privileged accounts,True,Critical,Security Operations
+41,Vendor security review overdue,False,Critical,Security Operations
+42,Critical vulnerability remediation past SLA,False,Critical,Security Operations
+43,Access review not completed for terminated users,True,Critical,Security Operations
+44,Sensitive data classification missing,True,Critical,Security Operations
+45,Third-party risk assessment incomplete,False,Critical,Security Operations
+46,Weak password policy detected,False,Critical,Security Operations
+47,Security awareness training overdue,False,Critical,Security Operations
+48,Unencrypted sensitive data identified,False,Critical,Security Operations
+49,Missing audit logging configuration,False,Critical,Security Operations
+50,Multi-factor authentication not enforced for privileged accounts,True,Critical,Security Operations
+51,Vendor security review overdue,False,High,Governance Risk Compliance
+52,Critical vulnerability remediation past SLA,False,High,Governance Risk Compliance
+53,Access review not completed for terminated users,False,High,Governance Risk Compliance
+54,Sensitive data classification missing,True,High,Governance Risk Compliance
+55,Third-party risk assessment incomplete,True,High,Governance Risk Compliance
+56,Weak password policy detected,True,High,Governance Risk Compliance
+57,Security awareness training overdue,False,High,Governance Risk Compliance
+58,Unencrypted sensitive data identified,False,High,Governance Risk Compliance
+59,Missing audit logging configuration,False,High,Governance Risk Compliance
+60,Multi-factor authentication not enforced for privileged accounts,True,High,Governance Risk Compliance
+61,Vendor security review overdue,True,High,Governance Risk Compliance
+62,Critical vulnerability remediation past SLA,False,High,Governance Risk Compliance
+63,Access review not completed for terminated users,True,High,Governance Risk Compliance
+64,Sensitive data classification missing,False,High,Governance Risk Compliance
+65,Third-party risk assessment incomplete,False,High,Governance Risk Compliance
+66,Weak password policy detected,False,High,Governance Risk Compliance
+67,Security awareness training overdue,False,High,Governance Risk Compliance
+68,Unencrypted sensitive data identified,False,High,Governance Risk Compliance
+69,Missing audit logging configuration,False,High,Governance Risk Compliance
+70,Multi-factor authentication not enforced for privileged accounts,False,High,Governance Risk Compliance
+71,Vendor security review overdue,False,High,Governance Risk Compliance
+72,Critical vulnerability remediation past SLA,False,High,Governance Risk Compliance
+73,Access review not completed for terminated users,True,High,Governance Risk Compliance
+74,Sensitive data classification missing,False,High,Governance Risk Compliance
+75,Third-party risk assessment incomplete,False,High,Governance Risk Compliance
+76,Weak password policy detected,True,High,Governance Risk Compliance
+77,Security awareness training overdue,False,High,Governance Risk Compliance
+78,Unencrypted sensitive data identified,False,High,Governance Risk Compliance
+79,Missing audit logging configuration,True,High,Governance Risk Compliance
+80,Multi-factor authentication not enforced for privileged accounts,True,High,Governance Risk Compliance
+81,Vendor security review overdue,True,High,Governance Risk Compliance
+82,Critical vulnerability remediation past SLA,False,High,Governance Risk Compliance
+83,Access review not completed for terminated users,True,High,Governance Risk Compliance
+84,Sensitive data classification missing,False,High,Governance Risk Compliance
+85,Third-party risk assessment incomplete,True,High,Governance Risk Compliance
+86,Weak password policy detected,True,High,Governance Risk Compliance
+87,Security awareness training overdue,True,High,Governance Risk Compliance
+88,Unencrypted sensitive data identified,False,High,Governance Risk Compliance
+89,Missing audit logging configuration,True,High,Governance Risk Compliance
+90,Multi-factor authentication not enforced for privileged accounts,True,High,Governance Risk Compliance
+91,Vendor security review overdue,True,High,Governance Risk Compliance
+92,Critical vulnerability remediation past SLA,True,High,Governance Risk Compliance
+93,Access review not completed for terminated users,True,High,Governance Risk Compliance
+94,Sensitive data classification missing,False,High,Governance Risk Compliance
+95,Third-party risk assessment incomplete,True,High,Governance Risk Compliance
+96,Weak password policy detected,False,High,Governance Risk Compliance
+97,Security awareness training overdue,False,High,Governance Risk Compliance
+98,Unencrypted sensitive data identified,True,High,Governance Risk Compliance
+99,Missing audit logging configuration,False,High,Governance Risk Compliance
+100,Multi-factor authentication not enforced for privileged accounts,False,High,Governance Risk Compliance
+101,Vendor security review overdue,False,High,Governance Risk Compliance
+102,Critical vulnerability remediation past SLA,False,High,Governance Risk Compliance
+103,Access review not completed for terminated users,False,High,Governance Risk Compliance
+104,Sensitive data classification missing,False,High,Governance Risk Compliance
+105,Third-party risk assessment incomplete,True,High,Governance Risk Compliance
+106,Weak password policy detected,True,High,Governance Risk Compliance
+107,Security awareness training overdue,False,High,Governance Risk Compliance
+108,Unencrypted sensitive data identified,True,High,Governance Risk Compliance
+109,Missing audit logging configuration,True,High,Governance Risk Compliance
+110,Multi-factor authentication not enforced for privileged accounts,True,High,Governance Risk Compliance
+111,Vendor security review overdue,False,High,Governance Risk Compliance
+112,Critical vulnerability remediation past SLA,False,High,Governance Risk Compliance
+113,Access review not completed for terminated users,False,High,Governance Risk Compliance
+114,Sensitive data classification missing,False,High,Governance Risk Compliance
+115,Third-party risk assessment incomplete,False,High,Governance Risk Compliance
+116,Weak password policy detected,True,High,Governance Risk Compliance
+117,Security awareness training overdue,False,High,Governance Risk Compliance
+118,Unencrypted sensitive data identified,False,High,Governance Risk Compliance
+119,Missing audit logging configuration,False,High,Governance Risk Compliance
+120,Multi-factor authentication not enforced for privileged accounts,False,High,Governance Risk Compliance
+121,Vendor security review overdue,True,Medium,IT Operations
+122,Critical vulnerability remediation past SLA,True,Medium,IT Operations
+123,Access review not completed for terminated users,False,Medium,IT Operations
+124,Sensitive data classification missing,False,Medium,IT Operations
+125,Third-party risk assessment incomplete,False,Medium,IT Operations
+126,Weak password policy detected,True,Medium,IT Operations
+127,Security awareness training overdue,True,Medium,IT Operations
+128,Unencrypted sensitive data identified,False,Medium,IT Operations
+129,Missing audit logging configuration,False,Medium,IT Operations
+130,Multi-factor authentication not enforced for privileged accounts,True,Medium,IT Operations
+131,Vendor security review overdue,False,Medium,IT Operations
+132,Critical vulnerability remediation past SLA,True,Medium,IT Operations
+133,Access review not completed for terminated users,True,Medium,IT Operations
+134,Sensitive data classification missing,False,Medium,IT Operations
+135,Third-party risk assessment incomplete,False,Medium,IT Operations
+136,Weak password policy detected,False,Medium,IT Operations
+137,Security awareness training overdue,False,Medium,IT Operations
+138,Unencrypted sensitive data identified,True,Medium,IT Operations
+139,Missing audit logging configuration,False,Medium,IT Operations
+140,Multi-factor authentication not enforced for privileged accounts,True,Medium,IT Operations
+141,Vendor security review overdue,True,Medium,IT Operations
+142,Critical vulnerability remediation past SLA,True,Medium,IT Operations
+143,Access review not completed for terminated users,False,Medium,IT Operations
+144,Sensitive data classification missing,False,Medium,IT Operations
+145,Third-party risk assessment incomplete,False,Medium,IT Operations
+146,Weak password policy detected,True,Medium,IT Operations
+147,Security awareness training overdue,True,Medium,IT Operations
+148,Unencrypted sensitive data identified,False,Medium,IT Operations
+149,Missing audit logging configuration,False,Medium,IT Operations
+150,Multi-factor authentication not enforced for privileged accounts,False,Medium,IT Operations
+151,Vendor security review overdue,True,Medium,IT Operations
+152,Critical vulnerability remediation past SLA,False,Medium,IT Operations
+153,Access review not completed for terminated users,False,Medium,IT Operations
+154,Sensitive data classification missing,True,Medium,IT Operations
+155,Third-party risk assessment incomplete,True,Medium,IT Operations
+156,Weak password policy detected,True,Medium,IT Operations
+157,Security awareness training overdue,True,Medium,IT Operations
+158,Unencrypted sensitive data identified,True,Medium,IT Operations
+159,Missing audit logging configuration,True,Medium,IT Operations
+160,Multi-factor authentication not enforced for privileged accounts,False,Medium,IT Operations
+161,Vendor security review overdue,True,Medium,IT Operations
+162,Critical vulnerability remediation past SLA,True,Medium,IT Operations
+163,Access review not completed for terminated users,False,Medium,IT Operations
+164,Sensitive data classification missing,False,Medium,IT Operations
+165,Third-party risk assessment incomplete,False,Medium,IT Operations
+166,Weak password policy detected,False,Medium,IT Operations
+167,Security awareness training overdue,False,Medium,IT Operations
+168,Unencrypted sensitive data identified,False,Medium,IT Operations
+169,Missing audit logging configuration,True,Medium,IT Operations
+170,Multi-factor authentication not enforced for privileged accounts,False,Medium,IT Operations
+171,Vendor security review overdue,True,Low,Business Operations
+172,Critical vulnerability remediation past SLA,False,Low,Business Operations
+173,Access review not completed for terminated users,False,Low,Business Operations
+174,Sensitive data classification missing,False,Low,Business Operations
+175,Third-party risk assessment incomplete,True,Low,Business Operations
+176,Weak password policy detected,False,Low,Business Operations
+177,Security awareness training overdue,False,Low,Business Operations
+178,Unencrypted sensitive data identified,True,Low,Business Operations
+179,Missing audit logging configuration,True,Low,Business Operations
+180,Multi-factor authentication not enforced for privileged accounts,True,Low,Business Operations
+181,Vendor security review overdue,False,Low,Business Operations
+182,Critical vulnerability remediation past SLA,True,Low,Business Operations
+183,Access review not completed for terminated users,True,Low,Business Operations
+184,Sensitive data classification missing,False,Low,Business Operations
+185,Third-party risk assessment incomplete,False,Low,Business Operations
+186,Weak password policy detected,False,Low,Business Operations
+187,Security awareness training overdue,False,Low,Business Operations
+188,Unencrypted sensitive data identified,True,Low,Business Operations
+189,Missing audit logging configuration,True,Low,Business Operations
+190,Multi-factor authentication not enforced for privileged accounts,True,Low,Business Operations
+191,Vendor security review overdue,True,Low,Business Operations
+192,Critical vulnerability remediation past SLA,False,Low,Business Operations
+193,Access review not completed for terminated users,True,Low,Business Operations
+194,Sensitive data classification missing,False,Low,Business Operations
+195,Third-party risk assessment incomplete,True,Low,Business Operations
+196,Weak password policy detected,True,Low,Business Operations
+197,Security awareness training overdue,True,Low,Business Operations
+198,Unencrypted sensitive data identified,True,Low,Business Operations
+199,Missing audit logging configuration,True,Low,Business Operations
+200,Multi-factor authentication not enforced for privileged accounts,False,Low,Business Operations

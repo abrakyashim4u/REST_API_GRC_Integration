@@ -1,0 +1,16 @@
+REST API GRC Data Integration Output
+
+API Connection Status: SUCCESS
+Total Findings Processed: 200
+
+Critical Findings: 50
+High Findings: 70
+Medium Findings: 50
+Low Findings: 30
+
+Generated Files:
+- processed_findings.csv
+- governance_summary.txt
+
+Business Value:
+This tool demonstrates how GRC teams can automate external data collection, risk categorization, and governance reporting using Python and REST APIs.
